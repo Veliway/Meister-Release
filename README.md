@@ -53,20 +53,37 @@ The build includes the game executable, SDL3 runtime library, scene data, compil
 
 Other Windows PCs may need the Microsoft Visual C++ 2022 runtime and the .NET 10 runtime for projects that use scripts. There is currently no installer, code signing, or automatic updater.
 
+## Install Meister (Windows)
+
+**You do not need to build the engine or use a command prompt to install Meister.**
+
+1. Open the [Meister Releases page](../../releases).
+2. Download **`Meister.Setup.exe`** from the latest release.
+3. Run the installer and follow the on-screen instructions.
+4. Launch Meister from the installed app shortcut.
+
+That's it. The installer is the normal way for players and creators to install Meister.
+
+The release may also include a `Meister-vX.Y.Z-windows.zip` archive. This is an alternative download for users who specifically want the packaged files rather than the installer. Most users should choose `Meister.Setup.exe`.
+
 ## Requirements
 
-The development status currently records these dependencies and tools:
+For normal installation, use the Windows installer provided on the GitHub Releases page. You do **not** need Visual Studio, the Vulkan SDK, or source-code build tools.
 
-- Visual Studio 2022 Build Tools (Windows build environment).
+Games made with Meister may have additional runtime requirements depending on the features they use. The current development notes say that other Windows PCs may need the Microsoft Visual C++ 2022 runtime and the .NET 10 runtime for games that use C# scripts.
+
+## Build from source (developers)
+
+Building from source is only for developers working on Meister itself. It is **not** required to install or use the released engine.
+
+The recorded development environment includes:
+
+- Visual Studio 2022 Build Tools.
 - Vulkan SDK (the recorded Windows test environment used Vulkan SDK 1.4.370.0).
 - SDL 3.2.0.
 - Dear ImGui 1.91.8-docking.
 - nlohmann/json 3.11.3.
 - .NET 10 SDK/runtime for C# scripting.
-
-Exact platform requirements and setup steps may change. Consult `docs/SPEC.txt` for the full project requirements when that file is available.
-
-## Build
 
 On Windows, open **Developer PowerShell for VS 2022**, change to the repository's project directory, and run:
 
